@@ -1,3 +1,5 @@
+import { AdventureWeaver } from '@/components/adventure-weaver';
+
 export default function Home() {
-  return <></>;
+  return <AdventureWeaver />;
 }
